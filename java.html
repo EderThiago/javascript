@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    
+</head>
+
+
+<body>
+<h1 style="font-size:32px">Adivina pa</h1>
+
+
+
+<select id="color">
+  <option value="1">High Voltage</option>
+  <option value="2">Dirty Deeds Done Dirt Cheap</option>
+  <option value="3">Let There Be Rock</option>
+  <option value="4">Powerage</option>
+  <option value="5">Highway To Hell</option>
+  <option value="6">Back In Black</option>
+  <option value="7">For Those About To Rock</option>
+  <option value="8">Flick Of The Switch</option>
+  <option value="9">´74 Jailbreak</option>
+  <option value="10">Fly On The Wall</option>
+  <option value="11">Who Made Who</option>
+  <option value="12">Blow Up Your Video</option>
+  <option value="13">The Razor´s Edge</option>
+  <option value="14">Ballbreaker</option>
+  <option value="15">Bonfire</option>
+  <option value="16">Stiff Upper Lip</option>
+  <option value="17">Black Ice</option>
+  <option value="18">Backtracks</option>
+  <option value="19">Rock Or Bust</option>
+  <option value="20">Shot In The Dark</option>
+</select>
+<div id="Cancion"></div>
+
+
+<script>
+
+
+ let BrainShake={
+        letra: "Brain Shake",
+        valor: 8
+
+    };
+    let GetItHot={
+        letra: "Get It Hot",
+        valor: 5
+
+    };
+    let LiveWire={
+        letra: "Live Wire",
+        valor: 1
+
+    };
+
+// 1. Agrupamos las variables en un arreglo
+const opciones = [BrainShake.letra, GetItHot.letra, LiveWire.letra];
+
+// 2. Generamos un índice aleatorio
+const indiceAleatorio = Math.floor(Math.random() * opciones.length);
+
+// 3. Obtenemos el valor seleccionado
+const elementoElegido = opciones[indiceAleatorio];
+
+
+    
+let contenedor = document.getElementById("Cancion");
+let parrafo = document.createElement("p");  
+/* le damos contenido */
+  	parrafo.innerText = elementoElegido;
+contenedor.appendChild(parrafo); 
+
+
+</script>
+
+
+</body>
+</html>
